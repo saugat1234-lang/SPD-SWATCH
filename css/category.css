@@ -1,0 +1,272 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #d2d3d4;
+  font-family: "Roboto", serif;
+}
+
+/* for header section */
+header {
+  background-color: rgb(46, 45, 45);
+  color: white;
+  height: 70px;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+/* for nav bar */
+nav {
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  width: 100%;
+  height: 100%;
+}
+
+nav a {
+  cursor: pointer;
+  color: white;
+  font-size: 17px;
+  margin-right: 16px;
+  text-decoration: none;
+}
+
+.navigation a:hover {
+  color: black;
+}
+
+.name {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  border-radius: 100%;
+  height: 32px;
+  width: 32px;
+}
+
+/* search tab */
+.search-tab {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 0px;
+  background-color: #fff;
+  border-radius: 25px;
+  width: 100%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.search-tab input[type="text"] {
+  flex-grow: 1;
+  border: none;
+  padding: 10px 15px;
+  font-size: 16px;
+  border-radius: 25px;
+  outline: none;
+  width: 100%;
+}
+
+/* cart button */
+#cart {
+  background-color: #ffcc00;
+  border: none;
+  border-radius: 50%;
+  padding: 10px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+  transition: 0.2s ease-in-out;
+}
+
+#cart:hover {
+  transform: scale(1.1);
+  background-color: #e6b800;
+}
+
+#cart i {
+  font-size: 20px;
+  color: black;
+}
+
+/* for hover on buttons */
+button:hover {
+  background-color: rgb(207, 158, 10);
+  color: rgba(255, 255, 255, 1);
+  transition: 0.7s;
+}
+
+/* for all inserted images */
+main img {
+  height: 200px;
+  width: 200px;
+  border-radius: 90%;
+  margin-top: 20px;
+}
+
+/* hover effect on image */
+
+main img:hover {
+  transform: scale(1.1);
+}
+
+.main-division {
+  display: flex;
+  flex-wrap: wrap;
+  min-width: 200px;
+  justify-content: center;
+  gap: 64px;
+}
+
+.container {
+  flex-basis: calc(20% - 16px);
+  box-sizing: border-box;
+  margin-bottom: 20px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: 0.3s ease-in-out;
+}
+
+/* Enhanced shadow on hover */
+.container:hover {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.container img {
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  transition: 0.3s ease;
+}
+
+.container img:hover {
+  transform: scale(1.1);
+}
+
+.container h3 {
+  font-size: 1.2rem;
+  margin: 10px 0;
+  color: #333;
+}
+
+.container p {
+  color: #777;
+  font-size: 1rem;
+}
+.button-ba {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  padding: 16px;
+}
+
+.add-to-carts,
+.buy-now {
+  background-color: rgb(232, 174, 0);
+  color: rgba(255, 255, 255, 1);
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: bolder;
+  cursor: pointer;
+  border: none;
+  margin-top: 20px;
+  transition: 0.2s ease-in-out;
+}
+
+.add-to-carts:hover,
+.buy-now:hover {
+  background-color: rgb(207, 158, 10);
+  transform: scale(1.05);
+}
+
+.add-to-carts:active,
+.buy-now:active {
+  transform: scale(0.98);
+}
+
+/* for footer */
+footer {
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(46, 45, 45);
+  color: white;
+  padding: 10px 64px;
+  text-align: center;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-top a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-top img {
+  border-radius: 80%;
+  height: 20px;
+  width: 20px;
+}
+
+.footer-top h5 {
+  margin: 5px;
+}
+/*  Contact Info Section */
+.footer-contact {
+  margin-top: 20px;
+  padding: 10px;
+  border-top: 1px solid #888;
+}
+
+.footer-contact h5 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-info div {
+  margin: 5px 0;
+}
+
+.contact-info i {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.contact-info span {
+  font-size: 16px;
+}
+  .footer-contact {
+    text-align: center;
+  }
+

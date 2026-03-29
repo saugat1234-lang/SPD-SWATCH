@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Research page</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/research.css" />
+    <!-- internal css -->
+    <style>
+      th {
+        background-color: rgb(232, 174, 0);
+      }
+
+      th,
+      td {
+        padding: 10px;
+        border: 2px solid black;
+      }
+      table {
+        background-color: white;
+        box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3),
+          0 4px 6px rgba(0, 0, 0, 0.05);
+        background-color: rgb(254, 254, 251);
+        border-collapse: collapse;
+        width: 92%;
+        margin-left: 65px;
+      }
+      tr {
+        transition: all 0.15s ease-in-out;
+      }
+      #detailed-box {
+        background-color: white;
+        position: relative;
+        left: 10px;
+        /* box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3), 0 4px 6px rgba(0, 0, 0, 0.05); */
+      }
+      .components {
+        display: flex;
+        gap: 20rem;
+      }
+
+      .component-image {
+        transition: all 0.5s ease;
+      }
+
+      .component-image:hover {
+        transform: scale(1.1);
+      }
+      .component-1 {
+        position: relative;
+        left: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <!-- for brand name and logo -->
+        <div class="name">
+          <img class="logo" src="images/logoofSPDSwatch.jpg" alt="logo" />
+          <h2>SPD Swatch</h2>
+        </div>
+
+        <div class="nav">
+          <!-- home -->
+          <a href="home.html">Home</a>
+          <!-- blogs -->
+          <a href="blogs.html">Blogs</a>
+          <!-- products -->
+          <a href="products.html">Products</a>
+          <!-- research page -->
+          <a
+            href="research.html"
+            style="font-weight: 800; text-decoration: underline"
+            >Research</a
+          >
+          <!-- about us -->
+          <a href="about.html">About us</a>
+        </div>
+
+        <!-- Contact us-->
+        <a href="contact.html" style="margin-right: 80px"> Contact us </a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2
+          style="
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+          "
+        >
+          Comparative Analysis
+        </h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Criteria</th>
+              <th>SPD Swatch</th>
+              <th>Rolex</th>
+              <th>Omega</th>
+              <th>Flipkart</th>
+              <th>Fossil</th>
+              <th>Daraz</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Visual Design</td>
+              <td>Clean, modern, sophisticated</td>
+              <td>Luxury, minimalist</td>
+              <td>Sleek, professional</td>
+              <td>Sporty, bold</td>
+              <td>Casual, elegant</td>
+              <td>Marketplace-style vibrant design</td>
+            </tr>
+
+            <tr>
+              <td>User interface</td>
+              <td>Streamlined, with large imagery</td>
+              <td>High-end, sophisticated</td>
+              <td>Detailed, with clear focus on the product</td>
+              <td>Interactive, stylish</td>
+              <td>Simple, effective</td>
+              <td>Playful, engaging</td>
+            </tr>
+
+            <tr>
+              <td>User experience</td>
+              <td>Smooth, intuitive</td>
+              <td>Excellent for high-end buyers</td>
+              <td>Fast, interactive</td>
+              <td>User-friendly, accessible</td>
+              <td>Fun and approachable</td>
+              <td>Designed for easy browsing</td>
+            </tr>
+
+            <tr>
+              <td>Technologies used</td>
+              <td>HTML,CSS,Js</td>
+              <td>Custom CMS, React</td>
+              <td>Magento, React</td>
+              <td>React.js, Node.js, MYSQL</td>
+              <td>Shopify, React</td>
+              <td>PHP, laravel,Vue</td>
+            </tr>
+
+            <tr>
+              <td>Navigation structure</td>
+              <td>Top bar, side filters</td>
+              <td>Large main menu, categories</td>
+              <td>Clear, category-driven</td>
+              <td>Multi-layered, various filters</td>
+              <td>Horizontal menu, clear categories</td>
+              <td>Search-driven</td>
+            </tr>
+            <tr>
+              <td>Features and functionality</td>
+              <td>Basic watch options, no customization</td>
+              <td>Limited interaction, focus on elegance</td>
+              <td>Watch configurator, product comparison</td>
+              <td>Secure checkout, multiple payment options</td>
+              <td>Watch repair services</td>
+              <td>Seller ratings, live selling</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section style="margin-top: 50px">
+        <h2
+          style="
+            text-align: center;
+            color: rgb(32, 32, 32);
+            margin-bottom: 30px;
+          "
+        >
+          Components Comparison
+        </h2>
+        <!-- SPD-Swatch vs Rolex -->
+        <div
+          class="components"
+          style="
+            background-color: #f8f8f8;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+          "
+        >
+          <div class="component-1">
+            <h4 style="margin-bottom: 10px; color: rgb(232, 174, 0)">
+              SPD-Swatch
+            </h4>
+            <div style="display: flex">
+              <img
+                class="component-image"
+                style="
+                  height: 300px;
+                  width: 250px;
+                  border-radius: 8px;
+                  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                "
+                src="images/research/discount.png"
+                alt="watch"
+              />
+              <ul style="margin-left: 20px; list-style-type: circle">
+                <li style="margin-bottom: 10px">
+                  Discount amount is specified.
+                </li>
+                <li style="margin-bottom: 10px">
+                  Luxurious product with in budget.
+                </li>
+                <li>Focus on user-friendly experience.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="component-2">
+            <h4
+              style="
+                text-align: end;
+                margin-bottom: 10px;
+                color: rgb(232, 174, 0);
+              "
+            >
+              Rolex
+            </h4>
+            <div style="display: flex; flex-direction: row-reverse">
+              <img
+                class="component-image"
+                style="
+                  height: 300px;
+                  width: 250px;
+                  border-radius: 8px;
+                  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                "
+                src="images/research/rolexnodis.png"
+                alt="watch"
+              />
+              <ul style="margin-right: 20px; list-style-type: circle">
+                <li style="margin-bottom: 10px">
+                  Discount amount isn't stated.
+                </li>
+                <li style="margin-bottom: 10px">Luxury- focus design.</li>
+                <li>High-end market targeting with a limited product range.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- SPD-Swatch vs Omega -->
+        <div
+          class="components"
+          style="
+            background-color: #f8f8f8;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+          "
+        >
+          <div class="component-1">
+            <h4 style="margin-bottom: 10px; color: rgb(232, 174, 0)">
+              SPD-Swatch
+            </h4>
+            <div style="display: flex">
+              <img
+                class="component-image"
+                style="
+                  height: 300px;
+                  width: 250px;
+                  border-radius: 8px;
+                  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                "
+                src="images/research/price.png"
+                alt="watch"
+              />
+              <ul style="margin-left: 20px; list-style-type: circle">
+                <li style="margin-bottom: 10px">
+                  Price of each watch is specified.
+                </li>
+                <li style="margin-bottom: 10px">
+                  Offers multiple payment options for convenience.
+                </li>
+                <li>Responsive design, but not as polished as SPD Swatch.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="component-2">
+            <h4
+              style="
+                text-align: end;
+                margin-bottom: 10px;
+                color: rgb(232, 174, 0);
+              "
+            >
+              Omega
+            </h4>
+            <div style="display: flex; flex-direction: row-reverse">
+              <img
+                class="component-image"
+                style="
+                  height: 300px;
+                  width: 250px;
+                  border-radius: 8px;
+                  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                "
+                src="images/research/omega.png"
+                alt="watch"
+              />
+              <ul style="margin-right: 20px; list-style-type: circle">
+                <li style="margin-bottom: 10px">
+                  Price of products isn't given.
+                </li>
+                <li style="margin-bottom: 10px">
+                  Premium and classic watch design with a focus on performance.
+                </li>
+                <li>
+                  Less playful design, more formal approach to navigation.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- SPD-Swatch vs Flipkart-->
+        <div
+          class="components"
+          style="
+            background-color: #f8f8f8;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+          "
+        >
+          <div class="component-1">
+            <h4 style="margin-bottom: 10px; color: rgb(232, 174, 0)">
+              SPD-Swatch
+            </h4>
+            <div style="display: flex">
+              <img
+                class="component-image"
+                style="
+                  height: 300px;
+                  width: 300px;
+                  border-radius: 8px;
+                  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                "
+                src="images/research/spdfli.png"
+                alt="watch"
+              />
+              <ul style="margin-left: 20px; list-style-type: circle">
+                <li style="margin-bottom: 10px">
+                  provides higher-cost options but preserves brand exclusivity
+                </li>
+                <li>Highlights value-focused items.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="component-2">
+            <h4
+              style="
+                text-align: end;
+                margin-bottom: 10px;
+                color: rgb(232, 174, 0);
+              "
+            >
+              Flipkart
+            </h4>
+            <div style="display: flex; flex-direction: row-reverse">
+              <img
+                class="component-image"
+                style="
+                  height: 300px;
+                  width: 400px;
+                  border-radius: 8px;
+                  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                "
+                src="images/research/flipkart.png"
+                alt="watch"
+              />
+              <ul style="margin-right: 20px; list-style-type: circle">
+                <li style="margin-bottom: 10px">
+                  Offers buyers lower-cost options but may sacrifice brand
+                  exclusivity.
+                </li>
+                <li>Highlights every items.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- SPD-Swatch vs Fossil-->
+        <div
+          class="components"
+          style="
+            background-color: #f8f8f8;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+          "
+        >
+          <div class="component-1">
+            <h4 style="margin-bottom: 10px; color: rgb(232, 174, 0)">
+              SPD-Swatch
+            </h4>
+            <div style="display: flex">
+              <img
+                class="component-image"
+                style="
+                  height: 300px;
+                  width: 300px;
+                  border-radius: 8px;
+                  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                "
+                src="images/research/researchdesc.png"
+                alt="watch"
+              />
+              <ul style="margin-left: 20px; list-style-type: circle">
+                <li style="margin-bottom: 10px">
+                  Detailed description of products.
+                </li>
+                <li style="margin-bottom: 10px">
+                  Wide variety of options,it serves different financial needs.
+                </li>
+                <li>Focus on affordability and value.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="component-2">
+            <h4
+              style="
+                text-align: end;
+                margin-bottom: 10px;
+                color: rgb(232, 174, 0);
+              "
+            >
+              Fossil
+            </h4>
+            <div style="display: flex; flex-direction: row-reverse">
+              <img
+                class="component-image"
+                style="
+                  height: 300px;
+                  width: 300px;
+                  border-radius: 8px;
+                  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                "
+                src="images/research/fossildescrip.png"
+                alt="watch"
+              />
+
+              <ul style="margin-right: 20px; list-style-type: circle">
+                <li style="margin-bottom: 10px">
+                  Trendy design, more focused on fashion.
+                </li>
+                <li style="margin-bottom: 10px">
+                  Limited product variety compared to SPD Swatch.
+                </li>
+                <li>Less emphasis on detailed product description.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- SPD-Swatch vs Daraz -->
+
+        <div
+          class="components"
+          style="
+            background-color: #f8f8f8;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+          "
+        >
+          <div class="component-1">
+            <h4 style="margin-bottom: 10px; color: rgb(232, 174, 0)">
+              SPD-Swatch
+            </h4>
+            <div style="display: flex">
+              <img
+                class="component-image"
+                style="
+                  height: 250px;
+                  width: 300px;
+                  border-radius: 8px;
+                  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                "
+                src="images/research/categoryss.png"
+                alt="watch"
+              />
+
+              <ul style="margin-left: 20px; list-style-type: circle">
+                <li style="margin-bottom: 10px">
+                  Varies categories for all the age(Gents, Women, Kids).
+                </li>
+                <li style="margin-bottom: 10px">Overall ratings.</li>
+                <li>Great for budget-conscious shoppers.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="component-2">
+            <h4
+              style="
+                text-align: end;
+                margin-bottom: 10px;
+                color: rgb(232, 174, 0);
+              "
+            >
+              Daraz
+            </h4>
+            <div style="display: flex; flex-direction: row-reverse">
+              <img
+                class="component-image"
+                style="
+                  height: 250px;
+                  width: 300px;
+                  border-radius: 8px;
+                  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                "
+                src="images/research/darazcategory.png"
+                alt="watch"
+              />
+
+              <ul style="margin-right: 20px; list-style-type: circle">
+                <li style="margin-bottom: 10px">
+                  Categories for all ages is not given.
+                </li>
+                <li style="margin-bottom: 10px">
+                  Seller ratings and live selling options.
+                </li>
+                <li>
+                  Vast range of sellers can lead to significant variation in
+                  price.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div
+        id="detailed-box"
+        style="
+          padding: 30px;
+          margin: 40px;
+          border-radius: 10px;
+          box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        "
+      >
+        <article>
+          <h1
+            style="
+              /* color: rgb(232, 174, 0); */
+              margin-bottom: 20px;
+              text-align: center;
+            "
+          >
+            Detailed Analysis
+          </h1>
+          <p
+            style="
+              line-height: 1.6;
+              margin-bottom: 20px;
+              font-size: 16px;
+              color: #333;
+            "
+          >
+            After analyzing all the five websites, it is clear that SPD Swatch
+            offers an interactive and engaging experience due to its bold
+            design, intuitive user interface, and functionality. Rolex stands
+            out with its luxury-focused approach, while Omega provides a
+            balanced mix of performance and design. Flipkart offers a wide range
+            of products but lacks the luxury appeal of SPD Swatch, while Fossil
+            focuses more on trendy designs and customization options.
+          </p>
+          <p
+            style="
+              line-height: 1.6;
+              margin-bottom: 20px;
+              font-size: 16px;
+              color: #333;
+            "
+          >
+            Technologies like React.js and Vue.js allow websites like SPD Swatch
+            to deliver highly responsive experiences, while others like Daraz
+            rely on simpler frameworks. Based on these findings, SPD Swatch is
+            the leader in user experience and innovation, followed by Omega for
+            its performance-driven approach. Rolex maintains its position as a
+            luxury powerhouse, but SPD Swatch brings a fresh approach with a
+            sleek design.
+          </p>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="footer-top">
+        <div>
+          <h5>Social Links</h5>
+          <span>
+            <a href="https://www.facebook.com" target="_blank">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+            <a href="https://www.x.com" target="_blank">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="https://www.instagram.com" target="_blank">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </span>
+        </div>
+
+        <div>
+          <ul style="list-style: none">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="about.html">About us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5>Payment Methods</h5>
+          <span>
+            <img src="images/payments/esewa.jpg" alt="esewa" />
+            <img src="images/payments/fonepay.jpg" alt="fonepay" />
+            <img
+              src="images/payments/mastercard-logo.jpg"
+              alt="mastercardlogo"
+            />
+          </span>
+        </div>
+      </div>
+
+      <!-- Added Contact Info Section -->
+      <div class="footer-contact">
+        <h5>Contact us</h5>
+        <div class="contact-info">
+          <div><i class="fa-solid fa-phone"></i> <span>9800000000</span></div>
+          <div>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Putalisadak, Kathmandu</span>
+          </div>
+          <div>
+            <i class="fa-solid fa-envelope"></i>
+            <span>support@SPDSwatch.np</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <strong> &copy; 2025 SPD Swatch </strong>
+      </div>
+    </footer>
+    <script>
+      document.querySelectorAll("td").forEach(function (cell) {
+        cell.addEventListener("mouseenter", function () {
+          let row = this.parentElement;
+          row.style.backgroundColor = "rgba(232, 174, 0, 0.2)";
+        });
+
+        cell.addEventListener("mouseleave", function () {
+          let row = this.parentElement;
+          row.style.backgroundColor = "white";
+        });
+      });
+    </script>
+  </body>
+</html>

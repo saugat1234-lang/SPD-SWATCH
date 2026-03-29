@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Crystalline Aura Description</title>
+    <style>
+        /* for header section */
+        header {
+            background-color: rgb(46, 45, 45);
+            color: white;
+            height: 70px;
+            width: 100%;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+
+        /* for nav bar */
+        nav {
+            top: 0;
+            left: 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 32px;
+            width: 100%;
+        }
+
+        nav a {
+            cursor: pointer;
+            color: white;
+            font-size: 17px;
+            margin-right: 16px;
+            text-decoration: none;
+        }
+
+        .navigation-bar a:hover {
+            color: black;
+        }
+
+        .name {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .logo {
+            border-radius: 100%;
+            height: 32px;
+            width: 32px;
+        }
+
+        /* for footer */
+        footer {
+            display: flex;
+            flex-direction: column;
+            background-color: rgb(46, 45, 45);
+            color: white;
+            padding: 10px 64px;
+            text-align: center;
+        }
+
+        .footer-top {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .footer-top a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .footer-top img {
+            border-radius: 80%;
+            height: 20px;
+            width: 20px;
+        }
+
+        .footer-top h5 {
+            margin: 5px;
+        }
+
+        body{ 
+        font-family: "Roboto", serif;
+            background-color: #d2d3d4;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 80%;
+            margin: 10px auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
+        .product-image-container {
+            width: 45%;
+        }
+
+        .product-details-container {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-image {
+            width: 100%;
+            max-width: 100%;
+            border-radius: 5px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin: 20px 0;
+        }
+
+        .feature-item {
+            width: 45%;
+            background-color: #fff;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .add-to-carts,
+        .buy-now {
+            border-radius: 10px;
+            padding: 10px 20px;
+            margin: 20px;
+            cursor: pointer;
+            border: none;
+            background-color: #006d7a;
+            color: white;
+            font-size: 16px;
+        }
+
+        /* for hover on buttons */
+        .buy-now:hover,
+        .add-to-carts:hover {
+            background-color: red;
+            color: rgba(255, 255, 255, 1);
+            transition: 0.7s;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <!-- brand name and logo -->
+            <div class="name">
+                <img class="logo" src="../images/logoofSPDSwatch.jpg" alt="logo" />
+                <h2 style="color: white">SPD Swatch</h2>
+            </div>
+            <!-- nav bar -->
+               <div class="nav">
+                <a href="/home.html">Home</a>
+                <a href="/blogs.html">Blogs</a>
+                <a href="/product.html" style="font-weight:800;text-decoration: underline">Products</a>
+                <a href="/research.html">Research</a>
+                <a href="/about.html">About us</a>
+            </div>
+            <!-- Contact Us -->
+            <a href="contact.html" style="margin-right:80px">Contact us</a>
+        </nav>
+    </header>
+    <br /><br />
+    <main>
+        <h1 style="text-align: center;">Swarovski Crystalline Aura Watch: A Dazzling Touch of Elegance</h1>
+
+        <div class="container">
+            <!-- Product Image and Details -->
+            <div class="product-image-container">
+                <img src="../images/products/swarovski (crystalline aura).jpeg" alt="Swarovski Crystalline Aura Watch"
+                    class="product-image">
+            </div>
+            <div class="product-details-container">
+                <p style="text-align: justify;">The Swarovski Crystalline Aura Watch is the ultimate expression of
+                    luxury and sparkle. This exquisite timepiece is adorned with hundreds of shimmering Swarovski
+                    crystals, creating an enchanting aura of brilliance. The sophisticated dial and stainless steel case
+                    add to the elegance of the watch, making it a statement piece that captures attention and
+                    admiration. Whether for a special event or an everyday accessory, the Swarovski Crystalline Aura
+                    Watch brings a touch of glamour and refined elegance to any occasion.</p>
+                <div class="specifications-container">
+                    <h2>Specifications</h2>
+                    <ul>
+                        <li>Case Material: Stainless steel with a polished finish</li>
+                        <li>Dial: Shimmering dial with Swarovski crystals</li>
+                        <li>Water resistance: 30 meters (Suitable for everyday use and light splashes)</li>
+                        <li>Strap: Stainless steel bracelet with a sleek design</li>
+                        <li>Movement: Quartz movement for reliable and precise timekeeping</li>
+                    </ul>
+                    <h3>Price: Rs 60800</h3>
+                    <button class="buy-now">Buy Now</button>
+                    <button class="add-to-carts">Add to cart</button>
+                </div>
+            </div>
+        </div>
+
+        <section class="features">
+            <div class="feature-item">
+                <h2>Radiant Swarovski Crystals</h2>
+                <p>The Swarovski Crystalline Aura Watch features a dial encrusted with Swarovski crystals, offering a
+                    dazzling, radiant effect that catches the light beautifully.</p>
+            </div>
+            <div class="feature-item">
+                <h2>Elegant Stainless Steel Case</h2>
+                <p>The polished stainless steel case provides durability and an elegant finish, complementing the
+                    watch’s sparkling dial.</p>
+            </div>
+            <div class="feature-item">
+                <h2>Chic Stainless Steel Bracelet</h2>
+                <p>The sleek stainless steel bracelet ensures both comfort and style, adding sophistication to the
+                    overall design.</p>
+            </div>
+            <div class="feature-item">
+                <h2>Reliable Quartz Movement</h2>
+                <p>Powered by a quartz movement, the Swarovski Crystalline Aura Watch offers precise timekeeping with
+                    the added elegance of fine craftsmanship.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <!-- for footer section -->
+        <div class="footer-top">
+            <div>
+                <h5>Social Links</h5>
+                <span>
+                    <a href="#facebook">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                    <a href="#twitter">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                    <a href="#instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </span>
+            </div>
+          <div>
+                <ul style="list-style: none">
+                    <li>
+                        <a href="/#home">Home</a>
+                    </li>
+                    <li>
+                        <a href="/#blogs">Blogs</a>
+                    </li>
+                    <li>
+                        <a href="/#products">Products</a>
+                    </li>
+                    <li>
+                        <a href="/#research">Research</a>
+                    </li>
+                    <li>
+                        <a href="/#aboutus">About us</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div>
+                <h5>Payment Methods</h5>
+              <span>
+            <img src="../images/payments/esewa.jpg" alt="esewa" />
+            <img src="../images/payments/fonepay.jpg" alt="fonepay" />
+            <img src="../images/payments/mastercard-logo.jpg" alt="mastercardlogo" />
+          </span>
+            </div>
+        </div>
+
+         <!-- Added Contact Info Section -->
+  <div class="footer-contact">
+    <h5>Contact us</h5>
+    <div class="contact-info">
+      <div>
+        <i class="fa-solid fa-phone"></i> <span>9800000000</span>
+      </div>
+      <div>
+        <i class="fa-solid fa-location-dot"></i> <span>Putalisadak, Kathmandu</span>
+      </div>
+      <div>
+        <i class="fa-solid fa-envelope"></i> <span>support@SPDSwatch.np</span>
+      </div>
+    </div>
+  </div>
+
+        <div class="footer-bottom"><strong> &copy; 2025 SPD Swatch </strong></div>
+    </footer>
+
+    <script src="description.js"></script>
+</body>
+
+</html>

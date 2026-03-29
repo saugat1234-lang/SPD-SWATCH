@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Saugat Koirala - Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../css/portfolio.css" />
+  </head>
+  <body>
+    <header>
+      <div class="navigation-bar">
+        <div class="username">
+          <h1><i class="fa fa-user"></i> Saugat Koirala</h1>
+        </div>
+        <nav class="navigation-items">
+          <ul>
+            <li>
+              <a href="#Home" data-section="Home"
+                ><i class="fas fa-house"></i> Home</a
+              >
+            </li>
+            <li>
+              <a href="#Education" data-section="Education"
+                ><i class="fas fa-graduation-cap"></i> Education</a
+              >
+            </li>
+            <li>
+              <a href="#Skills" data-section="Skills"
+                ><i class="fas fa-wrench"></i> Skills</a
+              >
+            </li>
+            <li>
+              <a href="#Contact" data-section="Contact"
+                ><i class="fas fa-envelope"></i> Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="hamburger-menu">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="main-top" id="Home">
+          <div class="main-top-left">
+            <h1 class="main-heading">Hello, I'm Saugat Koirala</h1>
+            <div class="main-description">
+              <p>BIT student from</p>
+              <p>Itahari International</p>
+              <p>College(IIC)</p>
+            </div>
+            <div class="main-button">
+              <button class="btn" onclick="scrollToSection('Contact')">
+                Get in touch
+              </button>
+            </div>
+          </div>
+          <div class="main-top-right">
+            <img src="../images/portfolio/saugat copy.jpg" alt="Saugat Koirala" />
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="education" id="Education">
+          <h1 class="section-heading">Education</h1>
+          <div class="education-details">
+            <div class="education-item">
+              <i class="fas fa-university"></i>
+              <h2>S.E.E</h2>
+              <p>2019 - 2022</p>
+              <p>Delhi Public School Biratnagar</p>
+            </div>
+            <div class="education-item">
+              <i class="fas fa-university"></i>
+              <h2>+2</h2>
+              <p>2022 - 2024</p>
+              <p>Merryland College Biratnagar</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="skills" id="Skills">
+          <h1 class="section-heading">Skills</h1>
+          <div class="skills-item">
+            <i class="fab fa-html5"></i>
+            <h2>Advanced HTML5</h2>
+            <p>Creating in websites and making 2D games</p>
+          </div>
+          <div class="skills-item">
+            <i class="fab fa-css3-alt"></i>
+            <h2>CSS</h2>
+            <p>Basic animations, Flexbox</p>
+          </div>
+          <div class="skills-item">
+            <i class="fab fa-js"></i>
+            <h2>JavaScript</h2>
+            <p>Design patterns, and type safety</p>
+          </div>
+
+          <div class="skills-item">
+            <i class="fas fa-database"></i>
+            <h2>Database Management</h2>
+            <p>MySQL and other database management systems</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="contact" id="Contact">
+          <h1 class="section-heading">Contact</h1>
+          <div class="contact-form">
+            <form id="contactForm" onsubmit="handleSubmit(event)">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" required />
+                <span class="error" id="nameError"></span>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" required />
+                <span class="error" id="emailError"></span>
+
+                <label for="message">Message</label>
+                <textarea id="message" required></textarea>
+                <span class="error" id="messageError"></span>
+
+                <button type="submit" class="btn">Send Message</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+
+      <footer>
+        <div class="footer-content">
+          <div class="footer-section about">
+            <h2>About</h2>
+            <p>IT student from IIC college.</p>
+          </div>
+
+          <div class="footer-section links">
+            <h2>Quick Links</h2>
+            <ul>
+              <li>
+                <a href="#Home"><i class="fa fa-house"></i> Home</a>
+              </li>
+              <li>
+                <a href="#Education"
+                  ><i class="fa fa-graduation-cap"></i> Education</a
+                >
+              </li>
+              <li>
+                <a href="#Skills"><i class="fa fa-wrench"></i> Skills</a>
+              </li>
+              <li></li>
+              <li>
+                <a href="#Contact"><i class="fa fa-envelope"></i> Contact</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-section footer-contact">
+            <h2>Contact</h2>
+            <p><i class="fas fa-envelope"></i> koiralasaugat@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +977 - 9742278830</p>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>

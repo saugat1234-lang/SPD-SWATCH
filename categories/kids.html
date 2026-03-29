@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kids Collection</title>
+    <link rel="stylesheet" href="../css/category.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <!-- brand name and logo -->
+        <div class="name">
+          <img class="logo" src="../images/logoofSPDSwatch.jpg" alt="logo" />
+          <h2 style="color: white">SPD Swatch</h2>
+        </div>
+        <!-- nav-bar -->
+        <div class="nav">
+          <a href="/home.html">Home</a>
+          <a href="/blogs.html">Blogs</a>
+          <a
+            href="/product.html"
+            style="font-weight: 800; text-decoration: underline"
+            >Products</a
+          >
+          <a href="/research.html">Research</a>
+          <a href="/about.html">About us</a>
+        </div>
+        <!-- Contact Us -->
+        <a href="/contact.html" style="margin-right: 80px">Contact us</a>
+      </nav>
+    </header>
+ 
+    <main>
+      <!-- search tab -->
+      <div class="search-tab">
+        <input
+          type="text"
+          id="search"
+          placeholder="Search products..."
+          oninput="filterProducts()"
+        />
+        <!-- cart button -->
+        <button id="cart">
+          <a href="#cart"><i class="fa-solid fa-cart-shopping"></i></a>
+        </button>
+      </div>
+      <h1 style="text-align: center"><i>Kids Collection</i></h1>
+      <div class="main-division">
+        <div class="container">
+          <a href="../descriptions/casio.html">
+            <img src="../images/products/Casio.jpeg" alt="Casio" />
+          </a>
+          <h3>Casio</h3>
+          <p>Price:Rs 3562</p>
+          <br />
+          <div class="button-ba">
+            <button class="buy-now">Buy Now</button>
+            <button class="add-to-carts">Add to cart</button>
+          </div>
+        </div>
+        <div class="container">
+          <a href="../descriptions/icewatch.html">
+            <img src="../images/products/Ice Watch.jpeg" alt="Ice Watch" />
+          </a>
+          <h3>Ice Watch</h3>
+          <p>Price:Rs 3000</p>
+          <br />
+          <div class="button-ba">
+            <button class="buy-now">Buy Now</button>
+            <button class="add-to-carts">Add to cart</button>
+          </div>
+        </div>
+        <div class="container">
+          <a href="../descriptions/olazone girls.html">
+            <img
+              src="../images/products/Olzone girls.jpeg"
+              alt="Olazone Girls"
+            />
+          </a>
+          <h3>Olazone girls</h3>
+          <p>Price:Rs 1781</p>
+          <br />
+          <div class="button-ba">
+            <button class="buy-now">Buy Now</button>
+            <button class="add-to-carts">Add to cart</button>
+          </div>
+        </div>
+        <div class="container">
+          <a href="../descriptions/generic.html">
+            <img src="../images/products/Generic.jpeg" alt="Generic" />
+          </a>
+          <h3>Genric</h3>
+          <p>Price:Rs 2740</p>
+          <br />
+          <div class="button-ba">
+            <button class="buy-now">Buy Now</button>
+            <button class="add-to-carts">Add to cart</button>
+          </div>
+        </div>
+        <div class="container">
+          <a href="../descriptions/V-tech.html">
+            <img src="../images/products/V tech.jpeg" alt="V-tech" />
+          </a>
+          <h3>V tech</h3>
+          <p>Price:Rs 9316</p>
+          <br />
+          <div class="button-ba">
+            <button class="buy-now">Buy Now</button>
+            <button class="add-to-carts">Add to cart</button>
+          </div>
+        </div>
+        <div class="container">
+          <a href="../descriptions/timex.html">
+            <img src="../images/products/Timex.jpeg" alt="timex" />
+          </a>
+          <h3>Timex</h3>
+          <p>Price:Rs 2740</p>
+          <br />
+          <div class="button-ba">
+            <button class="buy-now">Buy Now</button>
+            <button class="add-to-carts">Add to cart</button>
+          </div>
+        </div>
+        <div class="container">
+          <a href="../descriptions/timex3.html">
+            <img src="../images/products/Timex (3).jpeg" alt="Timex" />
+          </a>
+          <h3>Timex</h3>
+          <p>Price:Rs 3151</p>
+          <br />
+          <div class="button-ba">
+            <button class="buy-now">Buy Now</button>
+            <button class="add-to-carts">Add to cart</button>
+          </div>
+        </div>
+        <div class="container">
+          <a href="../descriptions/gothwick.html">
+            <img src="../images/products/Gothwick.jpeg" alt="Gothwick" />
+          </a>
+          <h3>Gothwick</h3>
+          <p>Price:Rs 4110</p>
+          <br />
+          <div class="button-ba">
+            <button class="buy-now">Buy Now</button>
+            <button class="add-to-carts">Add to cart</button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- for footer section -->
+    <footer>
+      <div class="footer-top">
+        <div>
+          <h5>Social Links</h5>
+          <span>
+            <a href="https://www.facebook.com" target="_blank">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+            <a href="https://www.x.com" target="_blank">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="https://www.instagram.com" target="_blank">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </span>
+        </div>
+
+        <div>
+          <ul style="list-style: none">
+            <li>
+              <a href="/home.html">Home</a>
+            </li>
+            <li>
+              <a href="/blogs.html">Blogs</a>
+            </li>
+            <li>
+              <a href="/products.html">Products</a>
+            </li>
+            <li>
+              <a href="/research.html">Research</a>
+            </li>
+            <li>
+              <a href="/about.html">About us</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h5>Payment Methods</h5>
+          <span>
+            <img src="../images/payments/esewa.jpg" alt="esewa" />
+            <img src="../images/payments/fonepay.jpg" alt="fonepay" />
+            <img
+              src="../images/payments/mastercard-logo.jpg"
+              alt="mastercardlogo"
+            />
+          </span>
+        </div>
+      </div>
+ <!-- Added Contact Info Section -->
+ <div class="footer-contact">
+  <h5>Contact us</h5>
+  <div class="contact-info">
+    <div>
+      <i class="fa-solid fa-phone"></i> <span>9800000000</span>
+    </div>
+    <div>
+      <i class="fa-solid fa-location-dot"></i> <span>Putalisadak, Kathmandu</span>
+    </div>
+    <div>
+      <i class="fa-solid fa-envelope"></i> <span>support@SPDSwatch.np</span>
+    </div>
+  </div>
+</div>
+
+      <div class="footer-bottom"><strong> &copy; 2025 SPD Swatch </strong></div>
+    </footer>
+    <script src="../js/products.js"></script>
+  </body>
+</html>

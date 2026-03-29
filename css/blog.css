@@ -1,0 +1,240 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+ul {
+  list-style: none;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f1f1f1;
+}
+
+/* header-section*/
+header {
+background-color: rgb(46, 45, 45);
+color: white;
+height: 70px;
+width: 100%;
+position: sticky;
+top: 0;
+ z-index: 999;
+}
+
+nav {
+/* position: sticky; */
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0 32px;
+width: 100%;
+height: 100%;
+}
+
+nav a {
+cursor: pointer;
+color: white;
+font-size: 17px;
+margin-right: 16px;
+text-decoration: none;
+}
+.navigation-bar a:hover {
+color: black;
+}
+.name {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 16px;
+}
+.logo {
+border-radius: 100%;
+height: 32px;
+}
+/*--blog--*/
+#blog {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 60px 40px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+.blog-heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 40px;
+}
+.blog-heading span {
+  color: #d4a8a8;
+}
+.blog-heading h3 {
+  font-size: 2.2rem;
+  color: #7c6c63;
+  font-weight: 600;
+}
+.blog-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.blog-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 300px;
+  background-color: #ffffff;
+  border: none;
+  margin: 0;
+  border-radius: 16px;
+  height: 500px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.blog-img {
+  width: 100%;
+  height: 200px;
+}
+.blog-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.08);
+}
+.blog-img img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 16px 16px 0 0;
+}
+.blog-text {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+.blog-text span {
+  color: #f55050;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.blog-text span:hover {
+  color: #f80a0a;
+  transition: all ease 0.3s;
+}
+
+.blog-text .blog-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #504d4c;
+  margin: 8px 0;
+}
+.blog-text,
+.blog-title:hover {
+  color: #b6a397;
+  transition: all ease 0.3s;
+}
+.blog-text p {
+  color: #7a7a7a;
+  font-size: 0.95rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 20px 0;
+  line-height: 1.6;
+}
+.blog-text a {
+  color: #ffffff;
+  font-weight: 500;
+  background-color: #b6a397;
+  padding: 8px 16px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-top: auto;
+  transition: background-color 0.3s ease;
+}
+.blog-text a:hover {
+  background-color: #9c8e85;
+  color: #ffffff;
+}
+.readmore-text {
+  display: none;
+}
+  /* for footer */
+footer{
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(46, 45, 45);
+  color: white;
+  padding: 10px 64px;
+  text-align: center;
+  
+  }
+  .footer-top{
+    display: flex;
+    justify-content: space-between;
+  }
+  .footer-top  a{
+    color: white;
+    text-decoration: none;
+  }
+  .footer-top img{
+    border-radius: 80%;
+    height: 20px;
+    width: 20px;
+  }
+  .footer-top h5{
+    margin: 5px;
+  }
+  /*  Contact Info Section */
+.footer-contact {
+  margin-top: 20px;
+  padding: 10px;
+  border-top: 1px solid #888;
+}
+
+.footer-contact h5 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-info div {
+  margin: 5px 0;
+}
+
+.contact-info i {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.contact-info span {
+  font-size: 16px;
+}
+  .footer-contact {
+    text-align: center;
+  }
+
+  

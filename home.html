@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HomePage</title>
+    <link rel="stylesheet" href="css/home.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .video {
+  margin: 0;
+  height: 100vh;
+  object-fit: cover;
+  width: 100%;
+}
+
+.watch-item {
+  margin-top: 10rem;
+}
+.mens-watch {
+  /* object-fit: contain; */
+  height: 30rem;
+  width: 30rem;
+}
+.watch-mens {
+  height: 30rem;
+  width: 30rem;
+}
+.firstpara {
+  margin-top: 10rem;
+}
+.secondpara {
+  margin-top: 10rem;
+}
+#home-quote {
+  /* background-color: rgba(77, 73, 73, 0.5); */
+  position: absolute;
+  color: white;
+  top: 30%;
+  left: 25%;
+}
+#home-quote h1 {
+  font-size: 40px;
+}
+#home-quote p {
+  font-size: 25px;
+}
+.latest-watch {
+  display: flex;
+}
+.pic-container {
+  background-color: rgba(77, 73, 73, 0.5);
+  height: 90vh;
+  position: relative;
+  width: 100vw;
+}
+.pic-container img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.pic-container div {
+  position: absolute;
+  bottom: 5%;
+  left: 2%;
+}
+#prev-btn {
+  border: 2px solid transparent;
+  border-radius: 60%;
+  height: 32px;
+  width: 32px;
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  background-color: #e7e7e7;
+  transition: all 0.2s ease;
+}
+#prev-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 16px 0 rgba(0, 0, 0, 0.24),
+    0 17px 50px 0 rgba(0, 0, 0, 0.19);
+}
+#next-btn {
+  border-radius: 60%;
+  border: 2px solid transparent;
+  height: 32px;
+  width: 32px;
+  position: absolute;
+  right: 30px;
+  background-color: #e7e7e7;
+  top: 50%;
+}
+#next-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 16px 0 rgba(0, 0, 0, 0.24),
+    0 17px 50px 0 rgba(0, 0, 0, 0.19);
+}
+
+form {
+  /* height: 50px; */
+  width: 25rem;
+}
+
+.subscribe-container {
+  background-color: #e5e5e5;
+  padding: 50px 100px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 100%;
+  display: block;
+  margin: 60px auto;
+  max-width: 400px;
+}
+.subscribe-container p {
+  font-size: 0.9rem;
+  /* color: #333333; */
+  margin-bottom: 20px;
+}
+.subscribe-container h2 {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+#btn {
+  display: flex;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+#btn input {
+  color: #1c1c1c;
+  border: none;
+  padding: 12px;
+  flex: 1;
+  font-size: 1rem;
+}
+#btn button {
+  /* background-color: #ff6600; */
+
+  background-color: rgb(232, 174, 0);
+  color: whitesmoke;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+}
+#btn button:hover {
+  background-color: rgb(207, 158, 10);
+}
+
+/* for products */
+.new-arrivals-container {
+  display: flex;
+  gap: 32px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+#container {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-grow: 0;
+  border-radius: 16px;
+  background-color: #e5e5e5;
+  padding: 30px 60px;
+  height: 450px;
+  width: 200px;
+  /* margin: 20px; */
+}
+.on-sale-container {
+  padding-bottom: 60px;
+}
+#container img {
+  transition: all 0.2s ease;
+  height: 50%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10%;
+}
+#container img:hover {
+  transform: scale(1.1);
+}
+
+.details {
+  /* height: 40%; */
+  flex: 1;
+  /* position: relative; */
+}
+#add-to-carts {
+  position: relative;
+  bottom: 0;
+  background-color: rgb(232, 174, 0);
+  color: #1c1c1c;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: bolder;
+  cursor: pointer;
+  border: none;
+}
+#add-to-carts:hover {
+  background-color: rgb(207, 158, 10);
+}
+.on-sale-container {
+  display: flex;
+  gap: 32px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+      .checked {
+        color: orange;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <!-- for brand name and logo -->
+        <div class="name">
+          <img class="logo" src="images/logoofSPDSwatch.jpg" alt="logo" />
+          <h2>SPD Swatch</h2>
+        </div>
+        <!-- link -->
+        <div class="nav">
+          <a
+            href="home.html"
+            style="font-weight: 800; text-decoration: underline"
+            >Home</a
+          >
+          <a href="blogs.html">Blogs</a>
+          <a href="products.html">Products</a>
+          <a href="research.html">Research</a>
+          <a href="about.html">About us</a>
+        </div>
+
+        <!-- Contact us-->
+        <a href="contact.html" style="margin-right: 80px"> Contact us </a>
+      </nav>
+    </header>
+
+    <main>
+      <!--for video-->
+      <div style="position: relative">
+        <div id="home-quote">
+          <h1>Welcome to SPD Swatch</h1>
+          <p>
+            <strong>
+              let's Explore the precision and elegance of our exclusive Watch
+              collection.
+            </strong>
+          </p>
+        </div>
+        <video muted autoplay loop class="video">
+          <!-- yo video ko sound milaune la mp4 hunxa -->
+          <source src="videos/videocoursework.mp4" />
+        </video>
+      </div>
+
+      <!--New arrivals-->
+      <div class="new-and-sales" style="padding-left: 48px">
+        <h1>New Arrivals</h1>
+        <div class="new-arrivals-container">
+          <div id="container">
+            <img src="images/products/Guess (3).jpeg" />
+            <div class="details">
+              <h3>Guess</h3>
+              <p>
+                Price:Rs 25592
+                <br />
+                Description: mineral glass<br />chronograph
+              </p>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star"></span>
+            </div>
+
+            <div style="display: flex; justify-content: center">
+              <button id="add-to-carts" onclick="addToCart()">
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div id="container">
+            <img src="images/products/Cerruti (ecodrive B).jpeg" />
+            <div class="details">
+              <h3>Cerruti(ecodrive B)</h3>
+              <p>
+                Price:Rs 44800
+                <br />
+                Description: sapphire glass<br />display date
+              </p>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star"></span>
+              <span class="fa fa-star"></span>
+              <span class="fa fa-star"></span>
+            </div>
+
+            <div style="display: flex; justify-content: center">
+              <button id="add-to-carts" onclick="addToCart()">
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div id="container">
+            <img src="images/products/Fossil (ring watch).jpeg" />
+            <div class="details">
+              <h3>Fossil(Ring watch)</h3>
+              <p>
+                Price:Rs 19192
+                <br />
+                Description: chronograph,<br />
+                date
+              </p>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star"></span>
+              <span class="fa fa-star"></span>
+            </div>
+
+            <div style="display: flex; justify-content: center">
+              <button id="add-to-carts" onclick="addToCart()">
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div id="container">
+            <img src="images/products/Just cavali (twined).jpeg" />
+            <div class="details">
+              <h3>Just cavalli(twined)</h3>
+              <p>
+                Price:Rs 37200
+                <br />
+                Description: day date <br />feature
+              </p>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star"></span>
+            </div>
+
+            <div style="display: flex; justify-content: center">
+              <button id="add-to-carts" onclick="addToCart()">
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div id="container">
+            <img src="images/products/Raga.jpeg" />
+            <div class="details">
+              <h3>Guess</h3>
+              <p>
+                Price:Rs 12424
+                <br />
+                Description: water resistant
+              </p>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+            </div>
+
+            <div style="display: flex; justify-content: center">
+              <button id="add-to-carts" onclick="addToCart()">
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div id="container">
+            <img src="images/products/Timex.jpeg" />
+            <div class="details">
+              <h3>Timex</h3>
+              <p>
+                Price:Rs 2740
+                <br />
+                Description: acrylic glass <br />
+                fabric stap, wster resistant
+              </p>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star"></span>
+              <span class="fa fa-star"></span>
+            </div>
+
+            <div style="display: flex; justify-content: center">
+              <button id="add-to-carts" onclick="addToCart()">
+                Add to cart
+              </button>
+            </div>
+          </div>
+          <!-- Ending of new arrival container -->
+        </div>
+        <!-- Ending of parent div -->
+      </div>
+
+      <!-- Sales -->
+      <div class="sale" style="padding-left: 48px">
+        <h1>Sales</h1>
+        <div class="on-sale-container">
+          <div id="container">
+            <img src="images/products/Calvin Klein.jpeg" />
+            <div class="details">
+              <h3>Calvin Klein</h3>
+              <p>
+                <strong>Price: Rs. 20160</strong><br />
+                <del>Rs 25000 </del>
+                30% off
+                <br />
+                Description: mineral glass<br />perpetual calendar
+              </p>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+            </div>
+
+            <div style="display: flex; justify-content: center">
+              <button id="add-to-carts" onclick="addToCart()">
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div id="container">
+            <img src="images/products/Emporio Armani (2).jpeg" />
+            <div class="details">
+              <h3>Emporio Armani</h3>
+              <p>
+                <strong>Price: Rs. 26875</strong><br />
+                <del>Rs 38392</del>
+                30% off
+                <br />
+                Description: mineral glass<br />perpetual calendar
+              </p>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star"></span>
+            </div>
+
+            <div style="display: flex; justify-content: center">
+              <button id="add-to-carts" onclick="addToCart()">
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div id="container">
+            <img src="images/products/Casio (vintage).jpeg" />
+            <div class="details">
+              <h3>Casio(Vintage)</h3>
+              <p>
+                <strong>Price: Rs. 5435</strong><br />
+                <del>Rs 6362 </del>
+                15% off
+                <br />
+                Description: Resin glass, Alarm, Auto Calendar,<br />
+              </p>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+            </div>
+
+            <div style="display: flex; justify-content: center">
+              <button id="add-to-carts" onclick="addToCart()">
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div id="container">
+            <img src="images/products/Daniel Wellington (Pettie).jpeg" />
+            <div class="details">
+              <h3>Daniel Wellington(Pettie)</h3>
+              <p>
+                <strong>Price: Rs. 19200</strong><br />
+                <del>Rs 25600 </del>
+                25% off
+                <br />
+                Description: Chronograph
+              </p>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star"></span>
+            </div>
+
+            <div style="display: flex; justify-content: center">
+              <button id="add-to-carts" onclick="addToCart()">
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div id="container">
+            <img src="images/products/Just cavali (pelle solo).jpeg" />
+            <div class="details">
+              <h3>Just cavali(pelle solo)</h3>
+              <p>
+                <strong>Price: Rs. 28900</strong><br />
+                <del>Rs 34000 </del>
+                15% off
+                <br />
+                Description: water resistant
+              </p>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star"></span>
+            </div>
+
+            <div style="display: flex; justify-content: center">
+              <button id="add-to-carts" onclick="addToCart()">
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div id="container">
+            <img src="images/products/Olzone girls.jpeg" />
+            <div class="details">
+              <h3>Olzone girls</h3>
+              <p>
+                <strong>Price: Rs. 1514</strong><br />
+                <del>Rs 1781</del>
+                15% off
+                <br />
+                Description: Long life battery, shock resistant.
+              </p>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star"></span>
+              <span class="fa fa-star"></span>
+            </div>
+
+            <div style="display: flex; justify-content: center">
+              <button id="add-to-carts" onclick="addToCart()">
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div id="container">
+            <img src="images/products/Casio.jpeg" />
+            <div class="details">
+              <h3>Casio</h3>
+              <p>
+                <strong>Price: Rs. 2850</strong><br />
+                <del>Rs 3562 </del>
+                20% off
+                <br />
+                Description: Long life battery, shock resistant.
+              </p>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star"></span>
+              <span class="fa fa-star"></span>
+            </div>
+
+            <div style="display: flex; justify-content: center">
+              <button id="add-to-carts" onclick="addToCart()">
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div id="container">
+            <img src="images/products/Apple series 10.png" />
+            <div class="details">
+              <h3>Apple series 10</h3>
+              <p>
+                <strong>Price: Rs. 55300</strong><br />
+                <del>Rs 79000 </del>
+                30% off
+                <br />
+                Description: OLED display
+              </p>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star checked"></span>
+              <span class="fa fa-star"></span>
+              <span class="fa fa-star"></span>
+            </div>
+
+            <div style="display: flex; justify-content: center">
+              <button id="add-to-carts" onclick="addToCart()">
+                Add to cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pic-container">
+        <button id="prev-btn" onclick="prev()">
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <button id="next-btn" onclick="next()">
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+        <img id="pic-img" src="images/home/watch3.jpg" alt="mens-watch" />
+        <div>
+          <h1 id="pic-heading">Luxury You Can Wear</h1>
+          <p id="pic-text">Inspired by the past, crafted for the future</p>
+        </div>
+      </div>
+
+      <!-- newsletter -->
+      <div class="subscribe-container">
+        <form id="news-letter">
+          <div class="text">
+            <h2>Subscribe to our Newsletter</h2>
+            <p>
+              Get connected to know the latest collection of our brand.<br />
+              Subscribe
+            </p>
+          </div>
+          <div id="btn">
+            <input id="subscribe-email" placeholder="Enter your Email" />
+            <button id="subscribe">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <!-- This is the footer -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <h5>Social Links</h5>
+      <span>
+        <a href="https://www.facebook.com" target="_blank">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+        <a href="https://www.x.com" target="_blank">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+        <a href="https://www.instagram.com" target="_blank">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+      </span>
+    </div>
+
+    <div>
+      <ul style="list-style: none">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="blogs.html">Blogs</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="about.html">About us</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h5>Payment Methods</h5>
+      <span>
+        <img src="images/payments/esewa.jpg" alt="esewa" />
+        <img src="images/payments/fonepay.jpg" alt="fonepay" />
+        <img src="images/payments/mastercard-logo.jpg" alt="mastercardlogo" />
+      </span>
+    </div>
+  </div>
+
+  <!-- Added Contact Info Section -->
+  <div class="footer-contact">
+    <h5>Contact us</h5>
+    <div class="contact-info">
+      <div>
+        <i class="fa-solid fa-phone"></i> <span>9800000000</span>
+      </div>
+      <div>
+        <i class="fa-solid fa-location-dot"></i> <span>Putalisadak, Kathmandu</span>
+      </div>
+      <div>
+        <i class="fa-solid fa-envelope"></i> <span>support@SPDSwatch.np</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <strong> &copy; 2025 SPD Swatch </strong>
+  </div>
+</footer>
+    <script src="js/home.js"></script>
+  </body>
+</html>
